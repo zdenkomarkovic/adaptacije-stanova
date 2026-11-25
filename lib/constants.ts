@@ -9,14 +9,10 @@ export const SITE_DESCRIPTION =
   "Profesionalne adaptacije stanova i renoviranje kupatila u Nišu. Keramika, voda i kanalizacija, elektroinstalacije, molerski i gipsarski radovi. Sistem ključ u ruke. Besplatna procena.";
 
 export const CONTACT = {
-  phone: "063/723-9440",
-  phoneHref: "tel:+381637239440",
-  phone2: "063/460-010",
-  phoneHref2: "tel:+38163460010",
-  email: "pajakacar72@gmail.com",
-  emailHref: "mailto:pajakacar72@gmail.com",
-  whatsapp: "https://wa.me/381637239440",
-  viber: "viber://chat?number=%2B381637239440",
+  phone: "064/22232482",
+  phoneHref: "tel:+3816422232482",
+  whatsapp: "https://wa.me/3816422232482",
+  viber: "viber://chat?number=%2B3816422232482",
 };
 
 export const NAV_LINKS = [

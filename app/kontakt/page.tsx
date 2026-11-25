@@ -6,14 +6,14 @@ import { FadeUp, SlideIn, StaggerContainer, StaggerItem } from "@/components/sha
 export const metadata = buildMetadata({
   title: "Kontakt",
   description:
-    "Kontaktirajte nas za besplatnu procenu adaptacije stana ili renoviranja kupatila u Nišu. Telefon, Viber, WhatsApp: 063/723-9440 ili 063/460-010.",
+    "Kontaktirajte nas za besplatnu procenu adaptacije stana ili renoviranja kupatila u Nišu. Telefon, Viber, WhatsApp: 064/22232482.",
   url: "https://adaptacijastanovanis.com/kontakt",
 });
 
 const contactCards = [
   {
     title: "Telefon",
-    value: `${CONTACT.phone} / ${CONTACT.phone2}`,
+    value: CONTACT.phone,
     href: CONTACT.phoneHref,
     desc: "Dostupni radnim danima 07–20h",
     icon: (
@@ -47,19 +47,6 @@ const contactCards = [
     ),
     color: "bg-green-500",
   },
-  {
-    title: "Email",
-    value: CONTACT.email,
-    href: CONTACT.emailHref,
-    desc: "Odgovaramo u roku od 24h",
-    icon: (
-      <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
-        <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
-        <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
-      </svg>
-    ),
-    color: "bg-gold",
-  },
 ];
 
 export default function KontaktPage() {
@@ -85,7 +72,7 @@ export default function KontaktPage() {
 
       {/* Contact cards */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 -mt-6 relative z-10">
-        <StaggerContainer className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <StaggerContainer className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           {contactCards.map((card) => (
             <StaggerItem key={card.title}>
               <a
@@ -165,12 +152,6 @@ export default function KontaktPage() {
                       <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                     </svg>
                     {CONTACT.phone}
-                  </a>
-                  <a href={CONTACT.phoneHref2} className="btn-primary w-full justify-center text-sm">
-                    <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
-                    </svg>
-                    {CONTACT.phone2}
                   </a>
                 </div>
               </div>
