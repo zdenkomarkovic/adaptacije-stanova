@@ -9,10 +9,10 @@ export const SITE_DESCRIPTION =
   "Profesionalne adaptacije stanova i renoviranje kupatila u Nišu. Keramika, voda i kanalizacija, elektroinstalacije, molerski i gipsarski radovi. Sistem ključ u ruke. Besplatna procena.";
 
 export const CONTACT = {
-  phone: "064/22232482",
-  phoneHref: "tel:+3816422232482",
-  whatsapp: "https://wa.me/3816422232482",
-  viber: "viber://chat?number=%2B3816422232482",
+  phone: "063/460-010",
+  phoneHref: "tel:+38163460010",
+  whatsapp: "https://wa.me/38163460010",
+  viber: "viber://chat?number=%2B38163460010",
 };
 
 export const NAV_LINKS = [

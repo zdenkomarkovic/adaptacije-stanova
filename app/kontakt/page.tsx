@@ -6,7 +6,7 @@ import { FadeUp, SlideIn, StaggerContainer, StaggerItem } from "@/components/sha
 export const metadata = buildMetadata({
   title: "Kontakt",
   description:
-    "Kontaktirajte nas za besplatnu procenu adaptacije stana ili renoviranja kupatila u Nišu. Telefon, Viber, WhatsApp: 064/22232482.",
+    "Kontaktirajte nas za besplatnu procenu adaptacije stana ili renoviranja kupatila u Nišu. Telefon, Viber, WhatsApp: 063/460-010.",
   url: "https://adaptacijastanovanis.com/kontakt",
 });
 

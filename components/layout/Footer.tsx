@@ -151,6 +151,17 @@ export default function Footer() {
           <p className="text-white/60 text-xs font-body text-center">
             Poštujemo rokove &bull; Garantujemo kvalitet
           </p>
+          <p className="text-white/60 text-xs font-body text-center">
+            Izrada sajta:{" "}
+            <a
+              href="https://manikamwebsolutions.com/sr"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-gold transition-colors"
+            >
+              Manikam Web Solutions
+            </a>
+          </p>
         </div>
       </div>
     </footer>
