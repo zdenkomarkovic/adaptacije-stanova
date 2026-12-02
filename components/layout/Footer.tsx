@@ -121,6 +121,23 @@ export default function Footer() {
                 </div>
               </li>
               <li>
+                <a
+                  href={CONTACT.emailHref}
+                  className="flex items-start gap-3 text-white/60 hover:text-gold transition-colors group"
+                >
+                  <div className="w-9 h-9 rounded-lg bg-white/10 group-hover:bg-gold/20 flex items-center justify-center flex-shrink-0 transition-colors mt-0.5">
+                    <svg className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                      <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div className="text-xs text-white/40 font-body mb-0.5">Email</div>
+                    <div className="text-sm font-semibold font-heading">{CONTACT.email}</div>
+                  </div>
+                </a>
+              </li>
+              <li>
                 <div className="flex items-start gap-3">
                   <div className="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <svg className="w-4 h-4 text-gold" fill="currentColor" viewBox="0 0 20 20">

@@ -95,6 +95,7 @@ const localBusinessSchema = {
   description: SITE_DESCRIPTION,
   url: SITE_URL,
   telephone: CONTACT.phone,
+  email: CONTACT.email,
   address: {
     "@type": "PostalAddress",
     addressLocality: "Niš",

@@ -33,6 +33,16 @@ export default function Header() {
       <div className="bg-navy-light border-b border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex justify-between items-center py-2 text-sm">
           <div className="flex items-center gap-4 text-white/70">
+            <a
+              href={CONTACT.emailHref}
+              className="hidden sm:flex items-center gap-1.5 hover:text-gold transition-colors"
+            >
+              <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+              </svg>
+              {CONTACT.email}
+            </a>
           </div>
           <a
             href={CONTACT.phoneHref}

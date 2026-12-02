@@ -11,6 +11,8 @@ export const SITE_DESCRIPTION =
 export const CONTACT = {
   phone: "063/460-010",
   phoneHref: "tel:+38163460010",
+  email: "mirkomuskic@gmail.com",
+  emailHref: "mailto:mirkomuskic@gmail.com",
   whatsapp: "https://wa.me/38163460010",
   viber: "viber://chat?number=%2B38163460010",
 };
